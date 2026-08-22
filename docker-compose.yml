@@ -1,6 +1,6 @@
 services:
   django:
-    image: guilhermesland_dockerhub/cjas-backend:latest
+    image: guilhermesland/cjas-backend:latest
     container_name: cjas-django
     env_file:
       - .env
